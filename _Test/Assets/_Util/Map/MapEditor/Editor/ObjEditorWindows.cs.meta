@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 716bccf709adbf44db1114ad064451fe
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - m_PersistentViewDataDictionary: {instanceID: 0}
+  - EditorPrefab: {fileID: 7104189804779085843, guid: 02d07086fa6f7bb43a3f582c1a256de4,
+      type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

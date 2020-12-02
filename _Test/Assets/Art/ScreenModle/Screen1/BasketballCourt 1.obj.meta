@@ -1,0 +1,233 @@
+fileFormatVersion: 2
+guid: 03f25d2e5deafdd4980ad214c0237b73
+ModelImporter:
+  serializedVersion: 19
+  fileIDToRecycleName:
+    100000: //RootNode
+    100002: polySurface6_polySurface10 polySurface12
+    100004: polySurface6_polySurface10 polySurface13
+    100006: polySurface6_polySurface10 polySurface14
+    100008: polySurface6_polySurface10 polySurface15
+    100010: polySurface6_polySurface10 polySurface16 polySurface18
+    100012: polySurface6_polySurface10 polySurface16 polySurface19
+    100014: polySurface6_polySurface10 polySurface16 polySurface20 polySurface22
+    100016: polySurface6_polySurface10 polySurface16 polySurface20 polySurface23
+    100018: polySurface6_polySurface10 polySurface16 polySurface20 polySurface24
+    100020: polySurface6_polySurface10 polySurface16 polySurface20 polySurface25
+    100022: polySurface6_polySurface10 polySurface16 polySurface20 polySurface26
+    100024: polySurface6_polySurface10 polySurface16 polySurface21 polySurface20
+    100026: polySurface6_polySurface10 polySurface17 polySurface16
+    100028: polySurface6_polySurface11 polySurface10
+    100030: polySurface6_polySurface8
+    100032: polySurface6_polySurface9
+    100034: polySurface7_polySurface6
+    100036: polySurface6_polySurface10_polySurface12
+    100038: polySurface6_polySurface10_polySurface13
+    100040: polySurface6_polySurface10_polySurface14
+    100042: polySurface6_polySurface10_polySurface15
+    100044: polySurface6_polySurface10_polySurface16_polySurface18
+    100046: polySurface6_polySurface10_polySurface16_polySurface19
+    100048: polySurface6_polySurface10_polySurface16_polySurface20_polySurface22
+    100050: polySurface6_polySurface10_polySurface16_polySurface20_polySurface23
+    100052: polySurface6_polySurface10_polySurface16_polySurface20_polySurface24
+    100054: polySurface6_polySurface10_polySurface16_polySurface20_polySurface25
+    100056: polySurface6_polySurface10_polySurface16_polySurface20_polySurface26
+    100058: polySurface6_polySurface10_polySurface16_polySurface21_polySurface20
+    100060: polySurface6_polySurface10_polySurface17_polySurface16
+    100062: polySurface6_polySurface11_polySurface10
+    400000: //RootNode
+    400002: polySurface6_polySurface10 polySurface12
+    400004: polySurface6_polySurface10 polySurface13
+    400006: polySurface6_polySurface10 polySurface14
+    400008: polySurface6_polySurface10 polySurface15
+    400010: polySurface6_polySurface10 polySurface16 polySurface18
+    400012: polySurface6_polySurface10 polySurface16 polySurface19
+    400014: polySurface6_polySurface10 polySurface16 polySurface20 polySurface22
+    400016: polySurface6_polySurface10 polySurface16 polySurface20 polySurface23
+    400018: polySurface6_polySurface10 polySurface16 polySurface20 polySurface24
+    400020: polySurface6_polySurface10 polySurface16 polySurface20 polySurface25
+    400022: polySurface6_polySurface10 polySurface16 polySurface20 polySurface26
+    400024: polySurface6_polySurface10 polySurface16 polySurface21 polySurface20
+    400026: polySurface6_polySurface10 polySurface17 polySurface16
+    400028: polySurface6_polySurface11 polySurface10
+    400030: polySurface6_polySurface8
+    400032: polySurface6_polySurface9
+    400034: polySurface7_polySurface6
+    400036: polySurface6_polySurface10_polySurface12
+    400038: polySurface6_polySurface10_polySurface13
+    400040: polySurface6_polySurface10_polySurface14
+    400042: polySurface6_polySurface10_polySurface15
+    400044: polySurface6_polySurface10_polySurface16_polySurface18
+    400046: polySurface6_polySurface10_polySurface16_polySurface19
+    400048: polySurface6_polySurface10_polySurface16_polySurface20_polySurface22
+    400050: polySurface6_polySurface10_polySurface16_polySurface20_polySurface23
+    400052: polySurface6_polySurface10_polySurface16_polySurface20_polySurface24
+    400054: polySurface6_polySurface10_polySurface16_polySurface20_polySurface25
+    400056: polySurface6_polySurface10_polySurface16_polySurface20_polySurface26
+    400058: polySurface6_polySurface10_polySurface16_polySurface21_polySurface20
+    400060: polySurface6_polySurface10_polySurface17_polySurface16
+    400062: polySurface6_polySurface11_polySurface10
+    2300000: polySurface6_polySurface10 polySurface12
+    2300002: polySurface6_polySurface10 polySurface13
+    2300004: polySurface6_polySurface10 polySurface14
+    2300006: polySurface6_polySurface10 polySurface15
+    2300008: polySurface6_polySurface10 polySurface16 polySurface18
+    2300010: polySurface6_polySurface10 polySurface16 polySurface19
+    2300012: polySurface6_polySurface10 polySurface16 polySurface20 polySurface22
+    2300014: polySurface6_polySurface10 polySurface16 polySurface20 polySurface23
+    2300016: polySurface6_polySurface10 polySurface16 polySurface20 polySurface24
+    2300018: polySurface6_polySurface10 polySurface16 polySurface20 polySurface25
+    2300020: polySurface6_polySurface10 polySurface16 polySurface20 polySurface26
+    2300022: polySurface6_polySurface10 polySurface16 polySurface21 polySurface20
+    2300024: polySurface6_polySurface10 polySurface17 polySurface16
+    2300026: polySurface6_polySurface11 polySurface10
+    2300028: polySurface6_polySurface8
+    2300030: polySurface6_polySurface9
+    2300032: polySurface7_polySurface6
+    2300034: polySurface6_polySurface10_polySurface12
+    2300036: polySurface6_polySurface10_polySurface13
+    2300038: polySurface6_polySurface10_polySurface14
+    2300040: polySurface6_polySurface10_polySurface15
+    2300042: polySurface6_polySurface10_polySurface16_polySurface18
+    2300044: polySurface6_polySurface10_polySurface16_polySurface19
+    2300046: polySurface6_polySurface10_polySurface16_polySurface20_polySurface22
+    2300048: polySurface6_polySurface10_polySurface16_polySurface20_polySurface23
+    2300050: polySurface6_polySurface10_polySurface16_polySurface20_polySurface24
+    2300052: polySurface6_polySurface10_polySurface16_polySurface20_polySurface25
+    2300054: polySurface6_polySurface10_polySurface16_polySurface20_polySurface26
+    2300056: polySurface6_polySurface10_polySurface16_polySurface21_polySurface20
+    2300058: polySurface6_polySurface10_polySurface17_polySurface16
+    2300060: polySurface6_polySurface11_polySurface10
+    3300000: polySurface6_polySurface10 polySurface12
+    3300002: polySurface6_polySurface10 polySurface13
+    3300004: polySurface6_polySurface10 polySurface14
+    3300006: polySurface6_polySurface10 polySurface15
+    3300008: polySurface6_polySurface10 polySurface16 polySurface18
+    3300010: polySurface6_polySurface10 polySurface16 polySurface19
+    3300012: polySurface6_polySurface10 polySurface16 polySurface20 polySurface22
+    3300014: polySurface6_polySurface10 polySurface16 polySurface20 polySurface23
+    3300016: polySurface6_polySurface10 polySurface16 polySurface20 polySurface24
+    3300018: polySurface6_polySurface10 polySurface16 polySurface20 polySurface25
+    3300020: polySurface6_polySurface10 polySurface16 polySurface20 polySurface26
+    3300022: polySurface6_polySurface10 polySurface16 polySurface21 polySurface20
+    3300024: polySurface6_polySurface10 polySurface17 polySurface16
+    3300026: polySurface6_polySurface11 polySurface10
+    3300028: polySurface6_polySurface8
+    3300030: polySurface6_polySurface9
+    3300032: polySurface7_polySurface6
+    3300034: polySurface6_polySurface10_polySurface12
+    3300036: polySurface6_polySurface10_polySurface13
+    3300038: polySurface6_polySurface10_polySurface14
+    3300040: polySurface6_polySurface10_polySurface15
+    3300042: polySurface6_polySurface10_polySurface16_polySurface18
+    3300044: polySurface6_polySurface10_polySurface16_polySurface19
+    3300046: polySurface6_polySurface10_polySurface16_polySurface20_polySurface22
+    3300048: polySurface6_polySurface10_polySurface16_polySurface20_polySurface23
+    3300050: polySurface6_polySurface10_polySurface16_polySurface20_polySurface24
+    3300052: polySurface6_polySurface10_polySurface16_polySurface20_polySurface25
+    3300054: polySurface6_polySurface10_polySurface16_polySurface20_polySurface26
+    3300056: polySurface6_polySurface10_polySurface16_polySurface21_polySurface20
+    3300058: polySurface6_polySurface10_polySurface17_polySurface16
+    3300060: polySurface6_polySurface11_polySurface10
+    4300000: polySurface6_polySurface10 polySurface12
+    4300002: polySurface6_polySurface10 polySurface13
+    4300004: polySurface6_polySurface10 polySurface14
+    4300006: polySurface6_polySurface10 polySurface15
+    4300008: polySurface6_polySurface10 polySurface16 polySurface18
+    4300010: polySurface6_polySurface10 polySurface16 polySurface19
+    4300012: polySurface6_polySurface10 polySurface16 polySurface20 polySurface22
+    4300014: polySurface6_polySurface10 polySurface16 polySurface20 polySurface23
+    4300016: polySurface6_polySurface10 polySurface16 polySurface20 polySurface24
+    4300018: polySurface6_polySurface10 polySurface16 polySurface20 polySurface25
+    4300020: polySurface6_polySurface10 polySurface16 polySurface20 polySurface26
+    4300022: polySurface6_polySurface10 polySurface16 polySurface21 polySurface20
+    4300024: polySurface6_polySurface10 polySurface17 polySurface16
+    4300026: polySurface6_polySurface11 polySurface10
+    4300028: polySurface6_polySurface8
+    4300030: polySurface6_polySurface9
+    4300032: polySurface7_polySurface6
+    4300034: polySurface6_polySurface10_polySurface12
+    4300036: polySurface6_polySurface10_polySurface13
+    4300038: polySurface6_polySurface10_polySurface14
+    4300040: polySurface6_polySurface10_polySurface15
+    4300042: polySurface6_polySurface10_polySurface16_polySurface18
+    4300044: polySurface6_polySurface10_polySurface16_polySurface19
+    4300046: polySurface6_polySurface10_polySurface16_polySurface20_polySurface22
+    4300048: polySurface6_polySurface10_polySurface16_polySurface20_polySurface23
+    4300050: polySurface6_polySurface10_polySurface16_polySurface20_polySurface24
+    4300052: polySurface6_polySurface10_polySurface16_polySurface20_polySurface25
+    4300054: polySurface6_polySurface10_polySurface16_polySurface20_polySurface26
+    4300056: polySurface6_polySurface10_polySurface16_polySurface21_polySurface20
+    4300058: polySurface6_polySurface10_polySurface17_polySurface16
+    4300060: polySurface6_polySurface11_polySurface10
+    9500000: //RootNode
+  materials:
+    importMaterials: 1
+    materialName: 0
+    materialSearch: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    importBlendShapes: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    optimizeMeshForGPU: 1
+    keepQuads: 0
+    weldVertices: 1
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+    useFileScale: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 4
+  importAnimation: 1
+  copyAvatar: 0
+  humanDescription:
+    serializedVersion: 2
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    rootMotionBoneName: 
+    rootMotionBoneRotation: {x: 0, y: 0, z: 0, w: 1}
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 0
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  animationType: 2
+  humanoidOversampling: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

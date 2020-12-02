@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Skin
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings: []
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 1
+      enableTightPacking: 1
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: 1c7c99e9cb727422096bf8daa2858865, type: 3}
+    totalSpriteSurfaceArea: 4194304
+    bindAsDefault: 1
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 7c35e092333a044f6aabf0601a5f64a7, type: 3}
+  - {fileID: 21300000, guid: 3adaa2b7fbaf44846a8df450ce3f0bed, type: 3}
+  - {fileID: 21300000, guid: 951896d772808413bb06c3d15d114e61, type: 3}
+  - {fileID: 21300000, guid: 87e1cfd731e1141ee971de3cb4d450fe, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - shot_ep01-04-120_baoshi04-120_v0002.0046
+  - aaaaaaaa
+  - shot_ep01-04-120_baoshi04-120_v0002.0119
+  - shot_ep01-04-120_baoshi04-120_v0002.0120
+  m_Tag: Skin
+  m_IsVariant: 0
