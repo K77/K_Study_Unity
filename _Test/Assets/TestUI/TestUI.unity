@@ -1239,7 +1239,19 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 1425156770}
     m_Modifications:
+    - target: {fileID: 114024, guid: f60a724409ffc7040a73ed8228708887, type: 3}
+      propertyPath: m_Layer
+      value: 5
+      objectReference: {fileID: 0}
     - target: {fileID: 125252, guid: f60a724409ffc7040a73ed8228708887, type: 3}
+      propertyPath: m_Layer
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 160894, guid: f60a724409ffc7040a73ed8228708887, type: 3}
+      propertyPath: m_Layer
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 161190, guid: f60a724409ffc7040a73ed8228708887, type: 3}
       propertyPath: m_Layer
       value: 5
       objectReference: {fileID: 0}
@@ -1274,18 +1286,6 @@ PrefabInstance:
     - target: {fileID: 448676, guid: f60a724409ffc7040a73ed8228708887, type: 3}
       propertyPath: m_RootOrder
       value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 114024, guid: f60a724409ffc7040a73ed8228708887, type: 3}
-      propertyPath: m_Layer
-      value: 5
-      objectReference: {fileID: 0}
-    - target: {fileID: 161190, guid: f60a724409ffc7040a73ed8228708887, type: 3}
-      propertyPath: m_Layer
-      value: 5
-      objectReference: {fileID: 0}
-    - target: {fileID: 160894, guid: f60a724409ffc7040a73ed8228708887, type: 3}
-      propertyPath: m_Layer
-      value: 5
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: f60a724409ffc7040a73ed8228708887, type: 3}
