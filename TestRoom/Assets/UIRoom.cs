@@ -6,7 +6,9 @@ using UnityEngine.EventSystems;
 
 public class UIRoom : MonoBehaviour,IDragHandler
 {
-    public Camera _camera;
+    public Transform _camera;
+
+    public Transform _room;
     // Start is called before the first frame update
     void Start()
     {
@@ -16,8 +18,8 @@ public class UIRoom : MonoBehaviour,IDragHandler
     {
         if (eventData.clickCount == 1)
         {
-            Debug.Log("eventData.delta.y: "+eventData.delta.y);
-            _camera.transform.Rotate(new Vector3(0,-eventData.delta.x/10f,0));
+            //Debug.Log("eventData.delta.y: "+eventData.delta.y);
+            _room.Rotate(new Vector3(0,eventData.delta.x/10f,0));
         }
     
         return;
