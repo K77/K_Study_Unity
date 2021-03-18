@@ -64,4 +64,10 @@ public class TestSQLite : MonoBehaviour
         //关闭数据库连接
         sql.CloseConnection();
     }
+
+    void OnGUI(){
+        if(GUI.Button(new Rect(0,0,200,50),"test")){
+            
+        }
+    }
 }

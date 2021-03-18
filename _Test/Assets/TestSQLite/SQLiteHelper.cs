@@ -126,7 +126,7 @@ public class SQLiteHelper
         }
 
         string queryString = "UPDATE " + tableName + " SET " + colNames[0] + "=" + colValues[0];
-        for(int i=1; i<colValues.Length; i++) 
+        for(int i=1; i<colValues.Length; i++)
         {
             queryString+=", " + colNames[i] + "=" + colValues[i];
         }
