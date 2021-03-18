@@ -19,4 +19,8 @@ public class TestGit : MonoBehaviour
     void A()
     {
     }
+
+    void B()
+    {
+    }
 }
