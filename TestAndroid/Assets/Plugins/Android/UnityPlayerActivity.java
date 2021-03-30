@@ -12,5 +12,8 @@ public class UnityPlayerActivity extends com.unity3d.player.UnityPlayerActivity
         super.onCreate(bundle);
 
         Log.e("KKK", "UnityPlayerActivity onCreate: ");
+        
+        
     }
+
 }
