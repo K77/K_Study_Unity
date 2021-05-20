@@ -19,8 +19,12 @@ allprojects {
         google()
         jcenter()
         
-        maven { url "https://maven.atcloudbox.com/repository/ihandy-aws-group/" }
-        maven { url 'https://dl.bintray.com/umsdk/release' }
+        maven {
+            url "https://maven.atcloudbox.com/repository/ihandy-aws-group/"
+        }
+        maven{
+            url 'https://repo1.maven.org/maven2/'
+        }
         flatDir {
             dirs 'libs'
         }
@@ -43,11 +47,11 @@ dependencies {
 //    implementation 'cn.appcloudbox.ads:speed_k.debug:2020.08.04.001'
 //     implementation 'cn.appcloudbox.ads:diandian01_k:2021.03.31.001'
     
-    implementation 'com.tencent.bugly:crashreport:latest.release' //其中latest.release指代最新Bugly SDK版本号，也可以指定明确的版本号，例如2.1.9
-    implementation 'com.tencent.bugly:nativecrashreport:latest.release'
-    
-    implementation 'com.umeng.umsdk:game:8.0.0+G'
-    implementation 'com.umeng.umsdk:common:9.3.8'
+//     implementation 'com.tencent.bugly:crashreport:latest.release' //其中latest.release指代最新Bugly SDK版本号，也可以指定明确的版本号，例如2.1.9
+//     implementation 'com.tencent.bugly:nativecrashreport:latest.release'
+//     
+    implementation  'com.umeng.umsdk:common:9.3.8'// 必选
+    implementation  'com.umeng.umsdk:asms:1.2.2'// 必选
 }
 
 android {
