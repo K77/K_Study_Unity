@@ -106,7 +106,7 @@ namespace XLua
                 AddSearcher(StaticLuaCallbacks.LoadFromCustomLoaders, 3);
 #if !XLUA_GENERAL
                 AddSearcher(StaticLuaCallbacks.LoadFromResource, 4);
-                AddSearcher(StaticLuaCallbacks.LoadFromStreamingAssetsPath, -1);
+                // AddSearcher(StaticLuaCallbacks.LoadFromStreamingAssetsPath, -1);
 #endif
                 DoString(init_xlua, "Init");
                 init_xlua = null;

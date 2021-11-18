@@ -10,6 +10,7 @@ public class Main : MonoBehaviour
     void Start()
     {
         luaenv = new LuaEnv();
+        // luaenv.DoString("print('hello world from C#')");
         Application.targetFrameRate = 120;
         
         QueueMgr.instance.addMember(MgrLuaHotFix.instance);
