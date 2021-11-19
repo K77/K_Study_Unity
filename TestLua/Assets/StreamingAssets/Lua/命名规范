@@ -1,0 +1,50 @@
+一：命名规范：
+    1、脚本命名：大驼峰式命名：如：BaseClass
+	2、类命名：同脚本命名：如：BaseClass
+	3、函数命名：同类名，如：GetInstance
+	4、公有变量命名：小驼峰式命名：如：hotfixModule
+	5、私有变量命名：同公有变量，如：hotfixModule
+	6、局部变量命名：同公有变量
+	7、虚变量：单下划线，即：_
+	8、参数名命名：小写，如：同私有变量命名
+	9、元方法以及只能由内部调用的方法，以双下划线开头，其它同私有变量命名，如：析构函数__delete，内部成员self.__callback
+	10、系统功能扩展函数：全部使用小写，不用下划线，如对table的扩展：table.walksort
+	11、所有协程函数体以"Co"打头，如：CoAsyncLoad，表示该函数必须运行在协程中，并且可以使用任意协程相关函数
+    12、脚本必须添加头注释，说明用途和作者等；方法或变量加必要注释，复杂的方法加详细注释，说明参数，返回值
+
+二：类定义和使用
+	1、一般类定义为local，在脚本最后导出
+	2、类方法定义使用冒号方式，如：Coroutine:StartCoroutine()
+	3、类方法调用使用冒号方式，如：obj:StartCoroutine()
+    4、单例类都从Singleton继承，不要重写GetInstance、Delete方法
+    5、单例类调用使用singletonClass:GetInstance():function/.var访问
+    6、除了局部变量，不要使用成员变量或者全局变量缓存单例类引用，避免单例类销毁后还会存在引用，如：inst = singletonClass:GetInstance(),inst:function/.var
+	7、单例类的Instace只用来查询该单例类是否已经被创建，如：if singletonClass.Instance ~= nil then singletonClass:Delete() end
+	8、...
+
+三：UI框架
+	1、基本的MVC架构，控制层脚本命名为XXXCtrl，视图层脚本命名为XXXView，模型层脚本命名为XXXModel
+	2、CtrlView层直接依赖Ctrl层，间接依赖Model层（只读）；Ctrl层依赖Model层；Model层不依赖Ctrl和View层
+	3、...
+
+四：热补丁
+	1、具体的热补丁逻辑单独放到Lua脚本中，如：HotFixTest.lua
+	2、热补丁Lua脚本注册到 HotFixModules.lua 中
+	3、...
+
+五：工具类代码规范
+	1、所有和Lua语言直接相关的公共函数添加到LuaUtil
+	2、...
+
+六：框架代码规范
+	1、Framework目前下的代码保持业务无关性，便于框架的易迁移和高复用
+	2、GameLogic目录下存放具体的业务代码
+	3、XLua目录下存放所有热补丁代码
+    4、...
+
+七：性能
+	1、常规性能瓶颈：lua与Unity和cs的频繁交互造成高频率堆栈操作和Marshall操作
+	2、原则1：对性能要求较高且不易变的功能建议放CS侧
+	3、原则2：尽量避免与cs的交互，交互越少越好，如有必要，可在Lua实现对应于CS侧的相关类
+	4、原则3：对于高频使用的对象，尽量缓存
+    5、...

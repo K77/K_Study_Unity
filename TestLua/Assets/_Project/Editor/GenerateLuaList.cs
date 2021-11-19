@@ -31,11 +31,11 @@ public class GenerateLuaList : MonoBehaviour
         StringBuilder sb = new StringBuilder();
 
 
-        DirectoryInfo direction = new DirectoryInfo(Application.streamingAssetsPath + "/lua/");
+        DirectoryInfo direction = new DirectoryInfo(Application.streamingAssetsPath + "/Lua/");
         FileInfo[] arrStrAudioPath = direction.GetFiles("*",SearchOption.AllDirectories);
         foreach (var VARIABLE in arrStrAudioPath)
         {
-            if (VARIABLE.FullName.EndsWith(".meta"))
+            if (!VARIABLE.FullName.EndsWith(".lua"))
             {
                 continue;
             }
