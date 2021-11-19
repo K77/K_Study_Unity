@@ -23,14 +23,12 @@ public class MgrLuaHotFix : SingleMono<MgrLuaHotFix>
         {
             path = "file://" + path;
         }
-        Debug.Log("LUA: path: "+path);
         WWW www =new WWW(path);
 
         yield return www;
 
         if(www.isDone)
         {
-            Debug.Log("LUA: www.bytes.Length: "+www.bytes.Length);
             StartCoroutine(CopyAllFiles(www.text));
         }
         yield return null;
@@ -41,11 +39,7 @@ public class MgrLuaHotFix : SingleMono<MgrLuaHotFix>
         string[] paths = filePaths.Split('\n');
         List<string> list = new List<string>(paths);
         Debug.Log("Application.persistentDataPath: "+Application.persistentDataPath);
-        
-        // if (!Directory.Exists(Application.persistentDataPath+"/"+"Lua"))
-        // {
-        //     Directory.CreateDirectory(Application.persistentDataPath + "/" + "Lua");
-        // }
+
         foreach (var var in paths)
         {
             if (string.IsNullOrEmpty(var))
@@ -54,19 +48,10 @@ public class MgrLuaHotFix : SingleMono<MgrLuaHotFix>
             }
             string pathSource = Application.streamingAssetsPath + var;
             
-
-            // foreach (var VARIABLE in directory.Directory)
-            // {
-            //     if (!Directory.Exists(VARIABLE.ToString()))
-            //     {
-            //         
-            //     }
-            // }
             if (Application.platform != RuntimePlatform.Android)
             {
                 pathSource = "file://" + pathSource;
             }
-            Debug.Log("LUA: www.path "+pathSource);
             WWW www =new WWW(pathSource);
 
             yield return www;
@@ -78,12 +63,6 @@ public class MgrLuaHotFix : SingleMono<MgrLuaHotFix>
                 {
                     Directory.CreateDirectory(directory.Directory.FullName);
                 }
-                
-                // FileStream fs = new FileStream(pathTarget, FileMode.Create, FileAccess.Write);
-                // BinaryWriter bw = new BinaryWriter(fs);
-                // bw.Write(www.bytes);
-                // bw.Close();
-                // fs.Close();
 
                 File.WriteAllBytes(pathTarget, www.bytes);// todo
                 list.Remove(var);

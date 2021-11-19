@@ -20,7 +20,7 @@ public class Main : MonoBehaviour
         {
             System.GC.Collect();
             Application.targetFrameRate = 60;
-            luaenv.DoString("require 'Main'");
+            luaenv.DoString("require 'main'");
         });
     }
     // IEnumerator initComplete()

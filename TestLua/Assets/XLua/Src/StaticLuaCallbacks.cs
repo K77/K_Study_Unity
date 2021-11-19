@@ -718,7 +718,7 @@ namespace XLua
             try
             {
                 string filename = LuaAPI.lua_tostring(L, 1).Replace('.', '/') + ".lua";
-                var filepath = UnityEngine.Application.streamingAssetsPath + "/" + filename;
+                var filepath = UnityEngine.Application.streamingAssetsPath + "/Lua/" + filename;
 #if UNITY_ANDROID && !UNITY_EDITOR
                 UnityEngine.WWW www = new UnityEngine.WWW(filepath);
                 while (true)

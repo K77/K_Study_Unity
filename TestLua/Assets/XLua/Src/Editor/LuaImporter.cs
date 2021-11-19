@@ -20,8 +20,8 @@ using UnityEditor.Experimental.AssetImporters;
 public class LuaImporter : ScriptedImporter
 {
     const string Tag = "LuaImporter";
-    public static bool compile = false; // compile to lua byte code
-    public static bool strip = false;   // strip lua debug info
+    public static bool compile = true; // compile to lua byte code
+    public static bool strip = true;   // strip lua debug info
     public static bool encode = true;
 
     public static void Compile(string exe, string prmt)

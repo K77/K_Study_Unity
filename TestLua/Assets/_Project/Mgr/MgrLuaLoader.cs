@@ -14,10 +14,10 @@ public class MgrLuaLoader : SingleMono<MgrLuaLoader>
 #if UNITY_EDITOR
         Main.luaenv.AddLoader((ref string filename) =>
         {
-            string fullPath = Application.streamingAssetsPath + "/Lua/"+filename+".txt";
+            string fullPath = Application.streamingAssetsPath + "/Lua/"+filename+".lua";
             if (!File.Exists(fullPath))
             {
-                fullPath = Application.streamingAssetsPath + "/Lua/"+filename+".lua";
+                fullPath = fullPath + ".txt";
             }
             
             if (!File.Exists(fullPath))
@@ -25,13 +25,6 @@ public class MgrLuaLoader : SingleMono<MgrLuaLoader>
                 return null;
             }
 
-            // FileStream fs = new FileStream(fullPath, FileMode.Open, FileAccess.Read);
-            // BinaryReader br = new BinaryReader(fs);
-            // var tmp = br.ReadBytes((int) fs.Length);
-            // fs.Close();
-            // br.Close();
-            // return tmp;
-            
             var bytes = File.ReadAllBytes(fullPath);
             return bytes;
         });
