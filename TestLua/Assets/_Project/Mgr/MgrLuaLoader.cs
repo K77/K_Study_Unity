@@ -14,7 +14,8 @@ public class MgrLuaLoader : SingleMono<MgrLuaLoader>
 #if UNITY_EDITOR
         Main.luaenv.AddLoader((ref string filename) =>
         {
-            string fullPath = Application.streamingAssetsPath + "/Lua/"+filename+".lua";
+            
+            string fullPath = Application.streamingAssetsPath + "/LuaStudy/"+filename.Replace('.', '/') + ".lua";
             if (!File.Exists(fullPath))
             {
                 fullPath = fullPath + ".txt";

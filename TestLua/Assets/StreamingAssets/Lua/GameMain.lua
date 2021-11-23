@@ -27,6 +27,10 @@ function GameMain:UnitTest()
     end
 end
 
+function GameMain:Test()
+    
+end
+
 --启动游戏
 function GameMain:Start()
     --单元测试
