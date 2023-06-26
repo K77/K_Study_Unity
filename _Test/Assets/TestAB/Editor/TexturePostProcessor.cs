@@ -30,7 +30,7 @@ public class TexturePostProcessor : AssetPostprocessor
         
         // ASTC_RGBA_5x5 Bundle file size almost same as ETC_2_RGBA8
         // memory size is 2.6M, ETC2 is 4M
-        settings.format = rgbFormat ? TextureImporterFormat.ASTC_RGB_5x5 : TextureImporterFormat.ASTC_RGBA_5x5;
+        settings.format = rgbFormat ? TextureImporterFormat.ASTC_5x5 : TextureImporterFormat.ASTC_5x5;
         textureImporter.SetPlatformTextureSettings(settings);
         
 
