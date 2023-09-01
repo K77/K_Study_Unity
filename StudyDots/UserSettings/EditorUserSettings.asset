@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!162 &1
+EditorUserSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 4
+  m_ConfigSettings:
+    Advanced:
+      value: 183b144645154b6805011b0314355e1e15121c1d233a2a343e6b4773e4e1382be78d2b
+      flags: 0
+    Baking:
+      value: 184c
+      flags: 0
+    Hierarchy Window:
+      value: 183b144645154b7802000a2b17364d11021e17246e72662b47695d73a2a07478a2a503f9e33b2b39140deb394664416ebe60494bb64b4a4b514ebf2318f1191e04c835cc16c4160fce1a13c0c90ef3e6c1c1d1efd6c3eeddccdeb2f1fce9dbe8f1f0b1fe89b1ffccafbcbcebef939188ab8af7848c868987fa90fcd2a6dadfc6d4fb8cdad58ecbdeda82ae89b1a0a2b6b6a5ad829ab7acbb999f88b722e9ef31302b02fafcf8f6c0fdf92dc1577e9081666ea57176848889a09c6b89939c909b4b9597b9478f99935297579b23152032310538053a14052c1b292c1e1d2d61310227297f07797d2d2d3b134a454e794d6c4f214e3d2a4d44333040233e46545c62531d511e0c19065a726d494e636263696655666b32303b260f24343fed2220e23338e3c734fd38e5dde518f54165b0a7a7a85a5c584a7a4d49bd538280545880e20ecacb0f1b192cecc11de91be531ddeeecf8f0e4f8d8f4efcfedf99daab3f7a4f4b6ffe495bcebb9bceeedbdf18194b2a2cbb6c8c2bc8dba81c0d7d88c8295c597ce8fe29ce0cacfc3fb92
+      flags: 0
+    Inspector:
+      value: 183b144645154b7f041d1c2e113a7c1f1b0717242926320434391871b8a03239eef43383fa
+      flags: 0
+    Journaling:
+      value: 184c
+      flags: 0
+    RecentlyUsedSceneGuid-0:
+      value: 5a08575f5207595a0f5d59741173094444164f7d7d2a23317c7a4465bbe1646d
+      flags: 0
+    RecentlyUsedSceneGuid-1:
+      value: 50505152030d0f5a0f5a5f7a4821094415151d792a2c2762282d4865e3e53239
+      flags: 0
+    RecentlyUsedSceneGuid-2:
+      value: 565750075d04085f5858597212770c44121540297d7d70312c714937b6b23268
+      flags: 0
+    RecentlyUsedSceneGuid-3:
+      value: 550450575d545a5d5e0c547746765b441416487d282d7736292d4d60e4e16661
+      flags: 0
+    RecentlyUsedSceneGuid-4:
+      value: 0106555057040c0b5f0d0e2649205d44474e4b2f787075362f7d4864b1b26539
+      flags: 0
+    Systems Window:
+      value: 183b144645154b7802000a2b17364d11021e17246e72662b47695d73a2a07478a2a505e1e82d6f2f100cca3210371526d1051c05e22a040f2507f00b32f01c061ccb5a9f5adc0d09ce55768e8d5d91a3959694a8ebe3e8cff3d0b2f7c4e2ebfbfce2acf4a48ef3d298baf0bfa6ccc0f0c8c7b2869686ddd5afd79db9fe9392939996c5969bb4d0d4cebaaf9fae9484ab9fb4a998d7ffd9bf8f8b99fe0af3ef20262728fafcfa8588b2ae43827f7597987374835a78869a8187d025cc809c848a0ef0d9db06dbdadb21de0fad694077466f416141737b6079557d4f5151782c7d677c646e3a6e7264446f700204003e0805030643352f7859373a6d0e33475a5a130047404e435c1b606261634e6362636964262e26000e3e2511001133f93226cf3e3bf6a76fa93dece2ff079a437fb0b6ea9217
+      flags: 0
+    unity-platforms__ui-persistent-state:
+      value: 183b144645154b7d0202082d05376c0417031d6876681d0d61435d73a2a07608e3e03fe7e62e36333731fb3d103b4365b2313461eb
+      flags: 0
+    vcSharedLogLevel:
+      value: 0d5e400f0650
+      flags: 0
+  m_VCAutomaticAdd: 1
+  m_VCDebugCom: 0
+  m_VCDebugCmd: 0
+  m_VCDebugOut: 0
+  m_SemanticMergeMode: 2
+  m_DesiredImportWorkerCount: 2
+  m_StandbyImportWorkerCount: 2
+  m_IdleImportWorkerShutdownDelay: 60000
+  m_VCShowFailedCheckout: 1
+  m_VCOverwriteFailedCheckoutAssets: 1
+  m_VCProjectOverlayIcons: 1
+  m_VCHierarchyOverlayIcons: 1
+  m_VCOtherOverlayIcons: 1
+  m_VCAllowAsyncUpdate: 1
+  m_ArtifactGarbageCollection: 1
