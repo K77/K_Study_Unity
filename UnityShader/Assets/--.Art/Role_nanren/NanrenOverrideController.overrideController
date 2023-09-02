@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: NanrenOverrideController
+  m_Controller: {fileID: 9100000, guid: 32dd9e2eb3ef8e34996ee705011d12ac, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400002, guid: 6bb7290f22007074387cf6ac6fcb9240, type: 3}
+    m_OverrideClip: {fileID: 7400002, guid: aa768cad9c6575d4795d6b95df113dbf, type: 3}
+  - m_OriginalClip: {fileID: 7400004, guid: 7f83b5191c3a70d4ab82c0d42ac81300, type: 3}
+    m_OverrideClip: {fileID: 7400004, guid: 7f83b5191c3a70d4ab82c0d42ac81300, type: 3}
+  - m_OriginalClip: {fileID: 7400002, guid: 931476cf5a2231e4685ba7d917c192ff, type: 3}
+    m_OverrideClip: {fileID: 7400002, guid: 931476cf5a2231e4685ba7d917c192ff, type: 3}
