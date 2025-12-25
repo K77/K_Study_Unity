@@ -36,6 +36,11 @@ SpriteAtlas:
     bindAsDefault: 1
     isAtlasV2: 0
     cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys:
+    - 7c35e092333a044f6aabf0601a5f64a7: 21300000
+    - 3adaa2b7fbaf44846a8df450ce3f0bed: 21300000
+    - 951896d772808413bb06c3d15d114e61: 21300000
+    - 87e1cfd731e1141ee971de3cb4d450fe: 21300000
   m_MasterAtlas: {fileID: 0}
   m_PackedSprites:
   - {fileID: 21300000, guid: 7c35e092333a044f6aabf0601a5f64a7, type: 3}

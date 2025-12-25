@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Playables;
 
 public class TestAnimator : MonoBehaviour
 {
@@ -10,6 +11,7 @@ public class TestAnimator : MonoBehaviour
     void Start()
     {
         // Playable
+        AnimationClip aa;
     }
 
     // Update is called once per frame

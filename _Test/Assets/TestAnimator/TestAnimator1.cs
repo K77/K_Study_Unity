@@ -7,7 +7,7 @@
 using UnityEngine;
 using System.Collections;
 
-public class TestAnimator : MonoBehaviour {
+public class TestAnimator1 : MonoBehaviour {
 	
 	public GameObject playerNan;
 	public GameObject playerNv;

@@ -28,6 +28,7 @@ SpriteAtlas:
       allowAlphaSplitting: 0
       enableRotation: 1
       enableTightPacking: 1
+      enableAlphaDilation: 0
     secondaryTextureSettings: {}
     variantMultiplier: 1
     packables:
@@ -35,25 +36,34 @@ SpriteAtlas:
     bindAsDefault: 1
     isAtlasV2: 0
     cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys:
+    - 988a3b56ca030c74b95622b244baf055: 21300000
+    - bc8174287a422b944bd453f3c2133a06: 21300000
+    - f026572988d89a548a711aca3f7d7210: 21300000
+    - 00c5f25a83d460448a011fab581abf73: 21300000
+    - f0b1ac6ace413f14f9010c9a133f8090: 21300000
+    - 1f22b35c41d7dcd40b04b61b32974817: 21300000
+    - 7630ae7cd3b224f409d24f0ac7b358e9: 21300000
+    - 4d9dc03e13210e14d94e6c1af4a8aa88: 21300000
   m_MasterAtlas: {fileID: 0}
   m_PackedSprites:
-  - {fileID: 21300000, guid: 827c9cd4a3943534f909ac6473e17288, type: 3}
-  - {fileID: 21300000, guid: 5485e2f56028a3c4cb54f5caa167377e, type: 3}
-  - {fileID: 21300000, guid: 49b611e658efbf443b686a4036f74fe3, type: 3}
-  - {fileID: 21300000, guid: eb5f6e2757c821940b69cf1456f7865a, type: 3}
-  - {fileID: 21300000, guid: 9d7c6e4896067aa4fa512a00f692ac1c, type: 3}
-  - {fileID: 21300000, guid: a3983c59ebf804b4abba687bd7c9e92f, type: 3}
-  - {fileID: 21300000, guid: c19218dd8d5ef294db7bc20425f8f298, type: 3}
-  - {fileID: 21300000, guid: a94c9a7eb94ceec4a8d67a1890e22e51, type: 3}
+  - {fileID: 21300000, guid: 988a3b56ca030c74b95622b244baf055, type: 3}
+  - {fileID: 21300000, guid: bc8174287a422b944bd453f3c2133a06, type: 3}
+  - {fileID: 21300000, guid: f026572988d89a548a711aca3f7d7210, type: 3}
+  - {fileID: 21300000, guid: 00c5f25a83d460448a011fab581abf73, type: 3}
+  - {fileID: 21300000, guid: f0b1ac6ace413f14f9010c9a133f8090, type: 3}
+  - {fileID: 21300000, guid: 1f22b35c41d7dcd40b04b61b32974817, type: 3}
+  - {fileID: 21300000, guid: 7630ae7cd3b224f409d24f0ac7b358e9, type: 3}
+  - {fileID: 21300000, guid: 4d9dc03e13210e14d94e6c1af4a8aa88, type: 3}
   m_PackedSpriteNamesToIndex:
-  - ButtonBrakeUpSprite
   - ButtonThumbstickOverSprite
-  - ButtonArrowOverSprite
-  - ButtonAcceleratorOverSprite
+  - ButtonBrakeUpSprite
+  - GDPR_Btn
   - ButtonTimescaleSlowUpSprite
   - ButtonCameraCycleUpSprite
-  - GDPR_Btn
+  - ButtonArrowOverSprite
   - ButtonResetSprite
+  - ButtonAcceleratorOverSprite
   m_RenderDataMap: {}
   m_Tag: New Sprite Atlas
   m_IsVariant: 0

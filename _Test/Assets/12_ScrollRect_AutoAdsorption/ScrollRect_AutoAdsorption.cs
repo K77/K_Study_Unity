@@ -1,4 +1,4 @@
-using Unity.VisualScripting;
+// using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.EventSystems;
@@ -36,7 +36,7 @@ public class ScrollRect_AutoAdsorption : MonoBehaviour, IBeginDragHandler, IEndD
         if (layout == null)
         {
             Debug.LogError("Content下找不到GridLayoutGroup组件");
-            layout = content.AddComponent<GridLayoutGroup>();
+            layout = content.gameObject.AddComponent<GridLayoutGroup>();
         }
  
         layout.constraint = scrollRectType == ScrollRectType.Horizontal
