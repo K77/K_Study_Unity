@@ -67,12 +67,6 @@
       "dependencies": {},
       "url": "https://packages.unity.cn"
     },
-    "com.unity.playablegraph-visualizer": {
-      "version": "file:D:/_SysFolders/Downloads/_Baidu/graph-visualizer-master/graph-visualizer-master",
-      "depth": 0,
-      "source": "local",
-      "dependencies": {}
-    },
     "com.unity.settings-manager": {
       "version": "2.1.0",
       "depth": 2,
