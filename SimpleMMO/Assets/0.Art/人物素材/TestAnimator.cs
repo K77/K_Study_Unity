@@ -1,18 +1,14 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.Playables;
 
 public class TestAnimator : MonoBehaviour
 {
     public Animator animator;
-
     //状态 idle 0， 跑1，攻击2，死亡3
-    // private Playable aaa;
     // Start is called before the first frame update
     void Start()
     {
-        
         // Playable
     }
 
@@ -28,7 +24,6 @@ public class TestAnimator : MonoBehaviour
         {
             Debug.Log("a");
             StartCoroutine(startAtack());
-
         }
 
         if(Input.GetKeyDown(KeyCode.Alpha2))
