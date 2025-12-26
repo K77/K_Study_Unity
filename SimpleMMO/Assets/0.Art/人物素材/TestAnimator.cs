@@ -31,7 +31,7 @@ public class TestAnimator : MonoBehaviour
         if(Input.GetKeyDown(KeyCode.Alpha2))
         {
             Debug.Log("s");
-            StartCoroutine(startDIe());
+            StartCoroutine(startRun());
         }
         
         if(Input.GetKeyDown(KeyCode.Alpha3))
@@ -59,8 +59,8 @@ public class TestAnimator : MonoBehaviour
     IEnumerator startRun()
     {
         animator.SetInteger("State",1);
-        yield return new WaitForSeconds(0.1f);
-        animator.SetInteger("State",0);
+        // yield return new WaitForSeconds(0.1f);
+        // animator.SetInteger("State",0);
         yield break;
 
     }
