@@ -62,6 +62,7 @@ public class TestAddress : MonoBehaviour
     {
         Debug.Log("start load scene!");
         var handle = Addressables.LoadSceneAsync("Scene1", LoadSceneMode.Single, true);
+        // handle.
         handle.Completed  += (obj) =>
         {
             Debug.LogWarning($"Load async scene complete{obj.Status}");
