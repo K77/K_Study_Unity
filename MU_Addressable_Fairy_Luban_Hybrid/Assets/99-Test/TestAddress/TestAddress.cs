@@ -16,13 +16,13 @@ public class TestAddress : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        
+        Debug.Log(Application.persistentDataPath);   
     }
 
     // Update is called once per frame
     void Update()
     {
-        
+        // Debug.Log("asdfdsf");
     }
 
     private void OnGUI()
