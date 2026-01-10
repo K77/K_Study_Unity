@@ -21,16 +21,16 @@ public class ItemJig : MonoBehaviour, IDragHandler,IBeginDragHandler,IEndDragHan
         
     }
 
-    private int x;
-    private int y;
+    public int x { get; private set; }
+    public int y{ get; private set; }
     public void init(int x, int y)
     {
         this.x = x;this.y = y;
-        transform.localScale = Vector3.one * 1f / Main.CountRow;
-        txt.text = (y * Main.CountRow + x)+"";
+        transform.localScale = Vector3.one * 1f / MgrJigs.CountRow;
+        txt.text = (y * MgrJigs.CountRow + x)+"";
         // tmp = GameObject.Instantiate(btn,btn.transform.parent);
         (gameObject.transform as RectTransform).anchoredPosition = 
-            Vector2.right * (x+0.5f) * 960/Main.CountRow + Vector2.up * (y+0.5f) * 960/Main.CountRow; 
+            Vector2.right * (x+0.5f) * 960/MgrJigs.CountRow + Vector2.up * (y+0.5f) * 960/MgrJigs.CountRow; 
     }
 
     public void OnDrag(PointerEventData eventData)

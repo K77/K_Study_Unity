@@ -1,9 +1,10 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
-public class Main : MonoBehaviour
+public class MgrJigs : MonoBehaviour,IDragHandler,IEndDragHandler,IBeginDragHandler
 {
 
     public const int CountRow = 4;
@@ -28,10 +29,6 @@ public class Main : MonoBehaviour
             {
                 tmp = GameObject.Instantiate(jig,jig.transform.parent);
                 tmp.init(j,i);
-                // txt.text = (i * CountRow + j)+"";
-                // tmp = GameObject.Instantiate(btn,btn.transform.parent);
-                // (tmp.transform as RectTransform).anchoredPosition = 
-                //     Vector2.right * (j+0.5f) * 960/CountRow + Vector2.up * (i+0.5f) * 960/CountRow; 
             }
         }
         jig.gameObject.SetActive(false);
@@ -42,4 +39,21 @@ public class Main : MonoBehaviour
     {
         
     }
+    public void OnBeginDrag(PointerEventData eventData)
+    {
+        
+        Debug.Log(eventData.position+""+(transform.parent as RectTransform).anchoredPosition);
+    }
+    
+    public void OnDrag(PointerEventData eventData)
+    {
+        throw new System.NotImplementedException();
+    }
+
+    public void OnEndDrag(PointerEventData eventData)
+    {
+        throw new System.NotImplementedException();
+    }
+
+
 }
