@@ -3,9 +3,9 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 
-public class UIManager : MonoBehaviour
+public class UISlidePuzzle : MonoBehaviour
 {
-    public PuzzleManager puzzleManager;
+    public SlidePuzzleManager slidePuzzleManager;
     public Button resetButton;
     public Button easyButton;
     public Button mediumButton;
@@ -23,15 +23,15 @@ public class UIManager : MonoBehaviour
     // 重置游戏
     void ResetGame()
     {
-        puzzleManager.ResetGame();
+        slidePuzzleManager.ResetGame();
         messageText.text = "游戏已重置！";
     }
 
     // 设置难度
     void SetDifficulty(int size)
     {
-        puzzleManager.gridSize = size;
-        puzzleManager.GeneratePuzzle();
+        slidePuzzleManager.gridSize = size;
+        slidePuzzleManager.GeneratePuzzle();
         messageText.text = $"难度已设置为 {size}x{size}";
     }
 }

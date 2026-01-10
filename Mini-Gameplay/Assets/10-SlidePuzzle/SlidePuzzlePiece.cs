@@ -3,12 +3,12 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 
-public class PuzzlePiece : MonoBehaviour
+public class SlidePuzzlePiece : MonoBehaviour
 {
     private Vector2Int currentPosition;
     private Vector2Int targetPosition;
     private Image pieceImage;
-    [SerializeField]private PuzzleManager puzzleManager;
+    [SerializeField]private SlidePuzzleManager slidePuzzleManager;
 
     void Start()
     {
@@ -23,7 +23,7 @@ public class PuzzlePiece : MonoBehaviour
         currentPosition = position;
         // 更新UI位置
         RectTransform rect = GetComponent<RectTransform>();
-        float gridSize = puzzleManager.gridSize;
+        float gridSize = slidePuzzleManager.gridSize;
         float cellSize = rect.parent.GetComponent<RectTransform>().rect.width / gridSize;
         rect.anchoredPosition = new Vector2(
             position.y * cellSize - (gridSize - 1) * cellSize / 2,
@@ -77,6 +77,6 @@ public class PuzzlePiece : MonoBehaviour
     // 点击事件
     public void OnClick()
     {
-        puzzleManager.MovePiece(currentPosition);
+        slidePuzzleManager.MovePiece(currentPosition);
     }
 }

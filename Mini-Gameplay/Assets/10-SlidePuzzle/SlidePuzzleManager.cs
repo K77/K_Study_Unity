@@ -4,14 +4,14 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 
-public class PuzzleManager : MonoBehaviour
+public class SlidePuzzleManager : MonoBehaviour
 {
     public int gridSize = 3; // 拼图网格大小 (3x3)
     public Sprite puzzleImage; // 完整的拼图图片
     public Transform puzzleGrid; // 拼图网格父对象
     public GameObject piecePrefab; // 拼图碎片预制体
 
-    private List<PuzzlePiece> pieces = new List<PuzzlePiece>();
+    private List<SlidePuzzlePiece> pieces = new List<SlidePuzzlePiece>();
     private Vector2Int emptyPosition; // 空白位置
     private bool isGameStarted = false;
 
@@ -60,7 +60,7 @@ public class PuzzleManager : MonoBehaviour
                 // 创建碎片对象
                 GameObject pieceObject = Instantiate(piecePrefab, puzzleGrid);
                 pieceObject.transform.localScale = Vector3.one*pieceHeight;
-                PuzzlePiece piece = pieceObject.GetComponent<PuzzlePiece>();
+                SlidePuzzlePiece piece = pieceObject.GetComponent<SlidePuzzlePiece>();
                 
                 // 设置碎片位置
                 piece.SetPosition(new Vector2Int(row, col));
@@ -95,7 +95,7 @@ public class PuzzleManager : MonoBehaviour
             return false;
 
         // 找到要移动的碎片
-        PuzzlePiece pieceToMove = pieces.Find(p => p.GetCurrentPosition() == position);
+        SlidePuzzlePiece pieceToMove = pieces.Find(p => p.GetCurrentPosition() == position);
         if (pieceToMove == null) return false;
 
         // 交换位置
@@ -135,7 +135,7 @@ public class PuzzleManager : MonoBehaviour
     // 检查是否完成拼图
     bool CheckWin()
     {
-        foreach (PuzzlePiece piece in pieces)
+        foreach (SlidePuzzlePiece piece in pieces)
         {
             if (!piece.IsAtTargetPosition())
                 return false;
