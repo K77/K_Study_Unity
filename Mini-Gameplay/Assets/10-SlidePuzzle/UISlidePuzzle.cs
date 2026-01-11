@@ -5,7 +5,7 @@ using UnityEngine.UI;
 
 public class UISlidePuzzle : MonoBehaviour
 {
-    public SlidePuzzleManager slidePuzzleManager;
+    public _MgrSlidePuzzle mgrSlidePuzzle;
     public Button resetButton;
     public Button easyButton;
     public Button mediumButton;
@@ -23,15 +23,15 @@ public class UISlidePuzzle : MonoBehaviour
     // 重置游戏
     void ResetGame()
     {
-        slidePuzzleManager.ResetGame();
+        mgrSlidePuzzle.ResetGame();
         messageText.text = "游戏已重置！";
     }
 
     // 设置难度
     void SetDifficulty(int size)
     {
-        slidePuzzleManager.gridSize = size;
-        slidePuzzleManager.GeneratePuzzle();
+        mgrSlidePuzzle.gridSize = size;
+        mgrSlidePuzzle.GeneratePuzzle();
         messageText.text = $"难度已设置为 {size}x{size}";
     }
 }

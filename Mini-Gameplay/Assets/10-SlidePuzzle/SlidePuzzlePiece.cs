@@ -8,7 +8,7 @@ public class SlidePuzzlePiece : MonoBehaviour
     private Vector2Int currentPosition;
     private Vector2Int targetPosition;
     private Image pieceImage;
-    [SerializeField]private SlidePuzzleManager slidePuzzleManager;
+    [SerializeField]private _MgrSlidePuzzle mgrSlidePuzzle;
 
     void Start()
     {
@@ -23,7 +23,7 @@ public class SlidePuzzlePiece : MonoBehaviour
         currentPosition = position;
         // 更新UI位置
         RectTransform rect = GetComponent<RectTransform>();
-        float gridSize = slidePuzzleManager.gridSize;
+        float gridSize = mgrSlidePuzzle.gridSize;
         float cellSize = rect.parent.GetComponent<RectTransform>().rect.width / gridSize;
         rect.anchoredPosition = new Vector2(
             position.y * cellSize - (gridSize - 1) * cellSize / 2,
@@ -77,6 +77,6 @@ public class SlidePuzzlePiece : MonoBehaviour
     // 点击事件
     public void OnClick()
     {
-        slidePuzzleManager.MovePiece(currentPosition);
+        mgrSlidePuzzle.MovePiece(currentPosition);
     }
 }
