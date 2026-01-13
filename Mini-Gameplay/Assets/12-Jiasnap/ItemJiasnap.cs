@@ -7,7 +7,10 @@ public class ItemJiasnap : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        
+        // try
+        // {
+        //     await cloud
+        // }
     }
 
     // Update is called once per frame
