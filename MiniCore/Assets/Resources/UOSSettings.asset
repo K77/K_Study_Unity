@@ -12,11 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9a67a6ad6958142578ceda1d520aabfb, type: 3}
   m_Name: UOSSettings
   m_EditorClassIdentifier: 
-  encryptedAppID: 9FWlAQANF+udd4FXxiLZhZ/oXx2GxtyLH36vgLsZB86YdoWMbt/g//LoYwCZn4xo
-  encryptedAppSecret: fSzsZQMocip+U98LsQWgaoM+WO97PDXWltBIDrlIXVop0OCQIqeyGQf87lirCT/F
-  encryptedAppServiceSecret: nOV9TxE530Ds3NC4RTr78EKc2JhngGAewonm2NBT+6VXe11G73LD6PhWauC4ZeEo
-  encrptedProjectId: 4W2ZER7yBHc8uB9JGwu4nemUUCqoHtBi0gxGcY9GYgudm9cZyPkWQC9R5fC7cPGF
-  encrptedUserName: WLsMq/8BjV1yczgtFSfOGw==
+  encryptedAppID: 
+  encryptedAppSecret: 
+  encryptedAppServiceSecret: 
+  encrptedProjectId: 
+  encrptedUserName: 
   encryptedRoomProfileUUID: 
   encryptedMatchmakingConfigID: 
   configPairs: []
