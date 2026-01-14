@@ -12,5 +12,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5f1c0254cc6f415396fab55e2b1a880, type: 3}
   m_Name: UOSEnvironments
   m_EditorClassIdentifier: 
-  environments: []
-  selectedAppID: 
+  environments:
+  - environmentName: MiniCore
+    appID: 4391e28a-f13b-4a6b-bdc0-260134dbd126
+    appSecret: 29e2a93727a74858911ff63207369964
+    appServiceSecret: 00c109ed975741aebe30e7325d3d11fe
+    roomProfileUUID: 
+    matchmakingConfigID: 
+    configPairs: []
+  selectedAppID: 4391e28a-f13b-4a6b-bdc0-260134dbd126

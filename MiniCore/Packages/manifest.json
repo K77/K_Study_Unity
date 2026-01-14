@@ -2,6 +2,7 @@
   "dependencies": {
     "cn.tuanjie.minihost": "1.0.16",
     "cn.unity.uos.launcher": "https://cnb.cool/unity/uos/UOSLauncher.git",
+    "com.unity.addressables": "1.22.3",
     "com.unity.feature.development": "1.0.1",
     "com.unity.ide.rider": "3.0.38",
     "com.unity.ugui": "1.0.0",
