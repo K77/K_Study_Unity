@@ -6,6 +6,8 @@ CONF_ROOT=.
 
 dotnet $LUBAN_DLL \
     -t all \
-    -d json \
+    -d bin \
+    -c cs-bin \
     --conf $CONF_ROOT/luban.conf \
-    -x outputDataDir=output
+    -x outputDataDir=output \
+    -x outputCodeDir=output
