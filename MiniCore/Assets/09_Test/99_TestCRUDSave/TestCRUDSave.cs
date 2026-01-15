@@ -10,7 +10,7 @@ using UnityEngine;
 
 public class TestCRUDSave : MonoBehaviour
 {
-    private string userID = "1";
+    private string userID = "2";
     // Start is called before the first frame update
     async void Start()
     {
@@ -19,7 +19,7 @@ public class TestCRUDSave : MonoBehaviour
         // var saveItems = await CloudSaveSDK.Instance.Files.ListAllAsync();
 
         var userinfo = await Login(userID);
-        Debug.Log("adfdfds"+userinfo);
+        Debug.Log("adfdfds"+userinfo.User);
     }
 
     private async Task<bool> InitSDK()
@@ -75,6 +75,7 @@ public class TestCRUDSave : MonoBehaviour
                     ProgressType = ProgressType.Linear
                 };
                 var saveId = await CloudSaveSDK.Instance.Files.CreateAsync(username, data, options);
+                Debug.Log("new user!!!");
                 return new LoginResult
                 {
                     Ok = true,
@@ -97,6 +98,8 @@ public class TestCRUDSave : MonoBehaviour
             // 读取存档
             var saveData = await CloudSaveSDK.Instance.Files.LoadBytesAsync(saveItem.SaveId);
             var user = SerializeHelper.DeserializeFromByteArray<User>(saveData);
+            Debug.Log("net user!!!");
+
             return new LoginResult
             {
                 Ok = true,
@@ -128,6 +131,10 @@ public class User
     public List<Item> DrawPool { get; set; }
     public Dictionary<string, Item> Heroes { get; set; }
     public Dictionary<string, Item> Props { get; set; }
+    public override string ToString()
+    {
+        return Username+" "+Nickname;
+    }
 }
 
 public class Item
